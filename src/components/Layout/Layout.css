@@ -1,0 +1,13 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f3f4ff;
+}
+
+/* main area shifted right by sidebar + gap */
+.layout-main {
+  flex: 1;
+  padding: 16px;
+  margin-left: 100px; /* approx collapsed width + gap */
+  overflow-y: auto;
+}

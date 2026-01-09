@@ -1,0 +1,78 @@
+.about-page {
+  padding: 12px 12px 32px;
+}
+
+.about-section {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px 18px 20px;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+  margin-bottom: 18px;
+}
+
+.about-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.about-lead,
+.about-text {
+  font-size: 14px;
+  color: #475569;
+}
+
+.about-people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+}
+
+/* tabs */
+
+.about-tabs-header {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  margin-bottom: 14px;
+}
+
+.about-tab {
+  border: none;
+  background: transparent;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #4b5563;
+}
+
+.about-tab.active {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+}
+/* section background for teachers/developers */
+.about-section.teachers-section {
+  background: radial-gradient(circle at -10% 0%, #e0f2fe, #eef2ff);
+}
+
+.about-people-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .about-people-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .about-people-grid {
+    grid-template-columns: 1fr;
+  }
+}

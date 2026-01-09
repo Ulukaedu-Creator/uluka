@@ -1,0 +1,111 @@
+.presence-shell {
+  max-width: 1120px;
+  margin: 3rem auto;
+  padding: 2.5rem;
+  border-radius: 24px;
+  background: radial-gradient(circle at top left, #eef2ff 0, #ffffff 45%, #fdf2ff 100%);
+  box-shadow: 0 22px 55px rgba(15, 23, 42, 0.18);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+.presence-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.presence-title {
+  font-size: 1.9rem;
+  margin: 0;
+  color: #111827;
+}
+
+.presence-text {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #4b5563;
+}
+
+.presence-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.presence-btn {
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.8);
+  background: rgba(255, 255, 255, 0.9);
+  color: #111827;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.presence-btn:hover {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 1px rgba(79, 70, 229, 0.2);
+}
+
+.presence-btn-active {
+  background: linear-gradient(120deg, #4f46e5, #ec4899);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.35);
+}
+
+.presence-address-card {
+  margin-top: 0.5rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.96);
+  color: #e5e7eb;
+}
+
+.presence-address-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  opacity: 0.6;
+  margin-bottom: 0.2rem;
+}
+
+.presence-address-card h3 {
+  margin: 0 0 0.3rem 0;
+  font-size: 1.1rem;
+}
+
+.presence-address-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #cbd5f5;
+}
+
+/* Map side */
+.presence-map-wrapper {
+  border-radius: 20px;
+  overflow: hidden;
+  background: #020617;
+  box-shadow: inset 0 0 0 1px rgba(148, 163, 184, 0.35);
+}
+
+.presence-map {
+  height: 360px;
+  width: 100%;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .presence-shell {
+    padding: 1.5rem;
+    grid-template-columns: 1fr;
+  }
+
+  .presence-map {
+    height: 300px;
+  }
+}

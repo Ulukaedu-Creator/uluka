@@ -1,0 +1,91 @@
+.tools-page {
+  padding: 32px 24px;
+}
+
+.tools-heading {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.tools-tagline {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* Cards grid */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* exactly 4 cards per row */
+  gap: 16px;
+}
+
+
+/* Single card */
+.tool-card {
+  position: relative;
+  padding: 18px 16px 20px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: linear-gradient(145deg, #ffffff, #f9fafb);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    border-color 0.15s ease, background 0.15s ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-3px);
+  border-color: #4b4cfb;
+  box-shadow: 0 10px 24px rgba(75, 76, 251, 0.16);
+  background: linear-gradient(145deg, #ffffff, #eef2ff);
+}
+
+/* Icon circle */
+.tool-icon-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+/* Slightly different colors per card */
+.tool-icon-image {
+  background: rgba(56, 189, 248, 0.14);
+}
+
+.tool-icon-doc {
+  background: rgba(52, 211, 153, 0.16);
+}
+
+.tool-icon-sign {
+  background: rgba(251, 191, 36, 0.16);
+}
+
+.tool-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.tool-desc {
+  font-size: 13px;
+  color: #4b5563;
+  margin-bottom: 12px;
+}
+
+/* Small pill tag at bottom-left */
+.tool-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: #eef2ff;
+  color: #4b4cfb;
+  font-size: 11px;
+  font-weight: 500;
+}

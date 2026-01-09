@@ -1,0 +1,93 @@
+.subject-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 18px 16px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* smooth transitions */
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    background-image 0.35s ease-in-out,
+    background-color 0.35s ease-in-out,
+    color 0.22s ease;
+}
+
+/* default text colors */
+.subject-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #4f46e5;
+  margin-bottom: 6px;
+  transition: color 0.22s ease;
+}
+
+.subject-card-desc {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 10px;
+  transition: color 0.22s ease;
+}
+
+.subject-card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #0f172a;
+  transition: color 0.22s ease;
+}
+
+.subject-card-hovered,
+.subject-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 18px rgba(56, 189, 248, 0.7),
+    0 14px 35px rgba(15, 23, 42, 0.4);
+}
+
+/* when hovered (bg image active), make all text white */
+.subject-card-hovered .subject-card-title,
+.subject-card-hovered .subject-card-desc,
+.subject-card-hovered .subject-card-meta {
+  color: #ffffff;
+}
+
+.subject-card-icon-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  background: #e0f7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.subject-card-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.subject-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #4f46e5;
+  margin-bottom: 6px;
+}
+
+.subject-card-desc {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.subject-card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #0f172a;
+}

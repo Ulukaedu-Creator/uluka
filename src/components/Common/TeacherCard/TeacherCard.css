@@ -1,0 +1,90 @@
+/* Pro teacher/developer card */
+
+.teacher-card.pro {
+  position: relative;
+  background: radial-gradient(circle at 0% 0%, #e0f2fe, #eef2ff);
+  border-radius: 22px;
+  padding: 16px 16px 14px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
+}
+
+.teacher-card.pro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 120% -10%, #a855f7, transparent 55%);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.teacher-card.pro > * {
+  position: relative;
+  z-index: 1;
+}
+
+.teacher-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.teacher-avatar-lg {
+  flex-shrink: 0;
+}
+
+.teacher-avatar-placeholder-lg {
+  width: 72px;
+  height: 72px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #f9fafb;
+  font-size: 24px;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.45);
+}
+
+.teacher-name-lg {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 2px;
+}
+
+.teacher-role-lg {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4338ca;
+  margin-bottom: 2px;
+}
+
+.teacher-tags-lg {
+  font-size: 12px;
+  color: #475569;
+}
+
+.teacher-bio-lg {
+  font-size: 12px;
+  color: #1f2933;
+  margin-bottom: 10px;
+}
+
+/* socials */
+
+.teacher-socials {
+  display: flex;
+  gap: 8px;
+}
+
+.teacher-socials a {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.12);
+  color: #0f172a;
+  text-decoration: none;
+}
